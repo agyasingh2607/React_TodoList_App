@@ -1,16 +1,88 @@
-# React + Vite
+# 📝 TodoList App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple and responsive **TodoList application** built using **React**, **Tailwind CSS**, and **React Icons**.  
+This project focuses on understanding React fundamentals, component-based architecture, and clean UI styling with Tailwind.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Features
 
-## React Compiler
+- Add new tasks
+- Delete tasks
+- Mark tasks as completed
+- Clean and responsive UI
+- Reusable React components
+- Icons powered by React Icons
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🛠️ Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **React** – UI library
+- **Tailwind CSS** – Utility-first CSS framework
+- **React Icons** – Icon library
+- **JavaScript (ES6+)**
+
+---
+
+## 📂 Project Structure
+
+```bash
+todolist-app/
+├── src/
+│   ├── components/
+│   │   ├── Navbar.jsx
+│   ├── App.jsx
+│   ├── main.jsx
+│   └── index.css
+├── public/
+├── package.json
+└── README.md
+
+# Clone the repository
+git clone <your-repo-url>
+
+# Navigate to the project folder
+cd todolist-app
+
+# Install dependencies
+npm install
+
+# Start the development server
+npm run dev
+
+The app will run on http://localhost:5173/ (Vite default).
+
+## 📚 Learning Context
+
+This project was built as a **follow-along exercise** from the **Sigma Web Development Course** to practice:
+
+- React state management
+- Component reusability
+- Tailwind CSS styling
+- Modern frontend development workflow
+
+---
+
+## 🎯 Future Improvements
+
+- Persist todos using `localStorage`
+- Edit existing tasks
+- Filter completed / pending tasks
+- Add animations for better user experience
+
+---
+
+## 🙌 Acknowledgements
+
+- Sigma Web Development Course
+- React & Tailwind CSS documentation
+
+---
+
+## 📌 Author
+
+**Agya Singh**  
+🔗 [LinkedIn](https://linkedin.com/in/agya-singh-3a6655102)
+
+---
