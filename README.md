@@ -28,16 +28,27 @@ This project focuses on understanding React fundamentals, component-based archit
 ## 📂 Project Structure
 
 ```bash
-todolist-app/
+TodoList-App/
+├── node_modules/
+├── public/
+│   ├── icons/
+│   ├── favicon.png
+│   └── vite.svg
 ├── src/
 │   ├── components/
-│   │   ├── Navbar.jsx
+│   │   ├── TodoItem.jsx
+│   │   └── TodoList.jsx
+│   ├── App.css
 │   ├── App.jsx
-│   ├── main.jsx
-│   └── index.css
-├── public/
+│   ├── index.css
+│   └── main.jsx
+├── .gitignore
+├── eslint.config.js
+├── index.html
+├── package-lock.json
 ├── package.json
 └── README.md
+
 
 # Clone the repository
 git clone <your-repo-url>
