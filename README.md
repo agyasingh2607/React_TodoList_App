@@ -57,7 +57,9 @@ git clone <your-repo-url>
 cd todolist-app
 
 # Install dependencies
-npm install
+npm install tailwindcss @tailwindcss/vite
+npm install uuid
+npm install cors
 
 # Start the development server
 npm run dev
